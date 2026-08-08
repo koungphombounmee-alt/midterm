@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> Hồ Cá CSS3</title>
+	<meta charset="utf-8">
+	<style>
+body
+{
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: #061018;
+}
+#background
+{
+	position: relative;
+	width: 950px; height: 550px;
+	background-image: url("Image/ho_ca.jpg");
+	background-size: cover;
+	background-position: center;
+	overflow: hidden;
+}
+#shark
+{
+	left:100px; top:400px;
+	width: 220px; height: 80px;
+	position: absolute;
+	-webkit-animation-name: Shark;
+	-webkit-animation-duration: 10s;
+	-webkit-animation-timing-function: linear;
+	-webkit-animation-iteration-count: infinite;
+	-webkit-animation-play-state: running;	
+	-webkit-transform:scaleX(1);
+	animation-name: Shark;
+	animation-duration: 10s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+	animation-play-state: running;
+	transform:scaleX(1)
+}
+@-webkit-keyframes Shark
+{
+	0%   {left:100px; top:400px;}
+	1%   {left:100px; top:400px;}
+	20%  {left:700px; top:400px;}
+	40%  {left:700px; -webkit-transform:scaleX(-1);}
+	60%  {left:700px; top:100px; -webkit-transform:scaleX(-1);}
+	90%  {left:500px; top:100px; -webkit-transform:scaleX(-1);}
+	100% {left:500px; top:400px; -webkit-transform:scaleX(-1);}
+}
+@keyframes Shark
+{
+	0%   {left:100px; top:400px;}
+	1%   {left:100px; top:400px;}
+	20%  {left:700px; top:400px;}
+	40%  {left:700px; transform:scaleX(-1);}
+	60%  {left:700px; top:100px; transform:scaleX(-1);}
+	90%  {left:500px; top:100px; transform:scaleX(-1);}
+	100% {left:500px; top:400px; transform:scaleX(-1);}
+}
+
+	</style>
+</head>
+<body>
+
+<div id="background">
+
+    <div id="shark"><img src="Image/camap.png" width="220" height="80"></div>
+	
+</div>
+
+</body>
+</html>
